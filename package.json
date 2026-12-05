@@ -7,7 +7,7 @@
     "lerna": "9.0.7"
   },
   "devDependencies": {
-    "@ethberry/eslint-config": "5.0.13",
+    "@ethberry/eslint-config": "5.1.0",
     "husky": "9.1.7",
     "lint-staged": "17.6.2",
     "prettier": "3.10.1",
