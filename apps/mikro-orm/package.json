@@ -5,12 +5,12 @@
     "url": "https://ethberry.io/"
   },
   "dependencies": {
-    "@mikro-orm/core": "7.2.11",
-    "@mikro-orm/decorators": "7.2.11",
-    "@mikro-orm/migrations": "7.2.11",
+    "@mikro-orm/core": "7.2.17",
+    "@mikro-orm/decorators": "7.2.17",
+    "@mikro-orm/migrations": "7.2.17",
     "@mikro-orm/nestjs": "7.1.0",
-    "@mikro-orm/postgresql": "7.2.11",
-    "@mikro-orm/reflection": "7.2.11",
+    "@mikro-orm/postgresql": "7.2.17",
+    "@mikro-orm/reflection": "7.2.17",
     "@mikro-orm/sql-highlighter": "1.0.1",
     "@nestjs/common": "11.2.16",
     "@nestjs/config": "4.0.4",
@@ -25,14 +25,14 @@
     "dotenv": "17.4.2",
     "express": "5.3.0",
     "passport": "0.7.0",
-    "passport-jwt": "4.0.1",
+    "passport-jwt": "4.0.2",
     "pg": "8.23.1",
     "rxjs": "7.8.2",
     "ts-node": "10.9.2"
   },
   "devDependencies": {
     "@ethberry/cross-env": "0.0.5",
-    "@mikro-orm/cli": "7.2.11",
+    "@mikro-orm/cli": "7.2.17",
     "@nestjs/testing": "11.2.16",
     "@types/express": "5.0.6",
     "@types/jest": "30.0.0",
@@ -40,9 +40,9 @@
     "@types/passport": "1.0.17",
     "@types/passport-jwt": "4.0.2",
     "jest": "30.5.2",
-    "prettier": "3.10.1",
-    "ts-jest": "29.4.15",
-    "tsc-watch": "7.2.1",
+    "prettier": "3.10.3",
+    "ts-jest": "29.4.16",
+    "tsc-watch": "7.2.2",
     "typescript": "5.9.3"
   },
   "engines": {
